@@ -1,0 +1,243 @@
+{
+  "year": 2026,
+  "totals": {
+    "posts": 7586,
+    "comments": 31897,
+    "likes": 57306,
+    "members": 1279
+  },
+  "records": {
+    "activityScore": [
+      {
+        "rank": 1,
+        "period": "03/01–03/15",
+        "value": 19508
+      },
+      {
+        "rank": 2,
+        "period": "10/01–10/15",
+        "value": 18741
+      }
+    ],
+    "posts": [
+      {
+        "rank": 1,
+        "period": "03/01–03/15",
+        "value": 521
+      },
+      {
+        "rank": 2,
+        "period": "02/01–02/15",
+        "value": 514
+      }
+    ],
+    "postAuthors": [
+      {
+        "rank": 1,
+        "period": "02/16–02/28",
+        "value": 80
+      },
+      {
+        "rank": 2,
+        "period": "04/01–04/15",
+        "value": 64
+      },
+      {
+        "rank": 2,
+        "period": "07/16–07/31",
+        "value": 64
+      }
+    ],
+    "comments": [
+      {
+        "rank": 1,
+        "period": "01/16–01/31",
+        "value": 2441
+      },
+      {
+        "rank": 2,
+        "period": "03/01–03/15",
+        "value": 2377
+      }
+    ],
+    "commentAuthors": [
+      {
+        "rank": 1,
+        "period": "03/01–03/15",
+        "value": 116
+      },
+      {
+        "rank": 2,
+        "period": "03/16–03/31",
+        "value": 74
+      }
+    ],
+    "likes": [
+      {
+        "rank": 1,
+        "period": "03/01–03/15",
+        "value": 4365
+      },
+      {
+        "rank": 2,
+        "period": "02/16–02/28",
+        "value": 3757
+      }
+    ],
+    "likeAuthors": [
+      {
+        "rank": 1,
+        "period": "03/01-03/15",
+        "value": 139
+      },
+      {
+        "rank": 2,
+        "period": "10/01–10/15",
+        "value": 135
+      }
+    ],
+    "newMembers": [
+      {
+        "rank": 1,
+        "period": "10/01–10/15",
+        "value": 266
+      },
+      {
+        "rank": 2,
+        "period": "03/01–03/15",
+        "value": 144
+      }
+    ],
+    "views": [
+      {
+        "rank": 1,
+        "period": "10/01–10/15",
+        "value": 505
+      },
+      {
+        "rank": 2,
+        "period": "10/16–10/31",
+        "value": 195
+      }
+    ]
+  },
+  "growth": {
+    "startDate": "01/15",
+    "startScore": 14476,
+    "endLabel": "마지막 기록",
+    "endScore": 8648,
+    "reportedRate": -40.25
+  },
+  "correlation": {
+    "label": "좋아요와 활동점수",
+    "reportedPercent": 85,
+    "method": "미확인"
+  },
+  "boardStats": {
+    "total": 7352,
+    "items": [
+      {
+        "group": "밑줄·방송",
+        "name": "밑줄님 이거 봤어요",
+        "count": 1125
+      },
+      {
+        "group": "밑줄·방송",
+        "name": "유튜브 영상 후기",
+        "count": 51
+      },
+      {
+        "group": "밑줄·방송",
+        "name": "방송일정",
+        "count": 376
+      },
+      {
+        "group": "밑줄·방송",
+        "name": "밑줄 일기장",
+        "count": 129
+      },
+      {
+        "group": "밑줄·방송",
+        "name": "밑줄 방송후기",
+        "count": 204
+      },
+      {
+        "group": "밑줄·방송",
+        "name": "소몽이 방송후기",
+        "count": 1179
+      },
+      {
+        "group": "밑줄·방송",
+        "name": "오늘의 밑줄생각",
+        "count": 283
+      },
+      {
+        "group": "콘텐츠·팬활동",
+        "name": "콘텐츠 추천",
+        "count": 67
+      },
+      {
+        "group": "콘텐츠·팬활동",
+        "name": "굿즈 자랑",
+        "count": 140
+      },
+      {
+        "group": "콘텐츠·팬활동",
+        "name": "팬아트",
+        "count": 52
+      },
+      {
+        "group": "콘텐츠·팬활동",
+        "name": "팬영상",
+        "count": 12
+      },
+      {
+        "group": "콘텐츠·팬활동",
+        "name": "핫클립",
+        "count": 158
+      },
+      {
+        "group": "콘텐츠·팬활동",
+        "name": "치지직티콘 추천",
+        "count": 3
+      },
+      {
+        "group": "게시판·정보",
+        "name": "자유게시판",
+        "count": 2324
+      },
+      {
+        "group": "게시판·정보",
+        "name": "유머게시판",
+        "count": 87
+      },
+      {
+        "group": "게시판·정보",
+        "name": "정보 게시판",
+        "count": 94
+      },
+      {
+        "group": "일상·소통",
+        "name": "오밥머",
+        "count": 1015
+      },
+      {
+        "group": "일상·소통",
+        "name": "자랑거리",
+        "count": 36
+      },
+      {
+        "group": "일상·소통",
+        "name": "궁금해요",
+        "count": 17
+      }
+    ],
+    "excluded": [
+      "공지사항",
+      "이벤트",
+      "진행중인 이벤트",
+      "추억의 게시판 등 작성 건수가 기입되지 않은 게시판"
+    ],
+    "differenceFromOverall": 234
+  }
+}
